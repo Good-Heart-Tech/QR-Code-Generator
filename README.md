@@ -10,9 +10,9 @@ This app was developed and hosted by [Good Heart Tech](https://goodhearttech.org
 
 ## ✨ Features
 
-- Generate QR codes from text, URLs, or contact information
-- Customize QR code colors and styling
-- Download QR codes in high-resolution PNG format
+- Generate QR codes for URLs, app links, and WiFi networks
+- Scan pasted or uploaded QR code images and copy their raw text, including authenticator setup links
+- Download QR codes in PNG or JPEG format
 - Mobile-friendly interface
 - No registration required
 - Free to use
@@ -23,7 +23,8 @@ This app was developed and hosted by [Good Heart Tech](https://goodhearttech.org
 - HTML5
 - CSS3
 - JavaScript
-- QRCode.js library
+- QRCode.js library for generation
+- jsQR library for local image decoding (Apache 2.0; see `lib/jsQR-LICENSE`)
 - Hosted on Cloudflare Pages
 
 ## 💻 Running Locally
